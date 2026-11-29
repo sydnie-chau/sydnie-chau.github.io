@@ -95,6 +95,7 @@
 
     /* layout */
     body { --edge: clamp(16px, 8vw, 112px); padding-left: var(--edge); }
+    @media (max-width: 600px) { body { padding-left: 16px; } .stage { margin-left: auto; margin-right: auto; } }
     .bar button:nth-child(1) { background: #f4a3b4; } .bar button:nth-child(2) { background: #ffe08a; } .bar button:nth-child(3) { background: #a8d8b0; }
     .contact { font-size: 24px; }
   </style>
