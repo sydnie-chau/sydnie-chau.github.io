@@ -3,9 +3,58 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>sydnie chau</title>
-  <link rel="icon" type="image/png" href="data:image/png;base64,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">
-  <meta name="description" content="Sydnie Chau is a quantitative technologist at Radix Trading in New York.">
+  <title>Sydnie Chau · Software Engineer in New York</title>
+  <meta name="description" content="Sydnie Chau is a software engineer (quantitative technologist) at Radix Trading in New York. Previously search infra at Databricks, mobile at LinkedIn, and payments at Stripe.">
+  <meta name="author" content="Sydnie Chau">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://sydnie.me/">
+  <meta name="theme-color" content="#dcecfb">
+
+  <!-- icons -->
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+  <link rel="apple-touch-icon" href="https://sydnie.me/apple-touch-icon.png">
+
+  <!-- link previews (iMessage, Slack, LinkedIn, X, Discord) -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Sydnie Chau">
+  <meta property="og:title" content="Sydnie Chau · Software Engineer">
+  <meta property="og:description" content="Software engineer at Radix Trading in New York. Previously Databricks, LinkedIn, and Stripe.">
+  <meta property="og:url" content="https://sydnie.me/">
+  <meta property="og:image" content="https://sydnie.me/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sydnie Chau, software engineer at Radix Trading in New York, with a pixel art character">
+  <meta property="og:locale" content="en_US">
+  <meta property="profile:first_name" content="Sydnie">
+  <meta property="profile:last_name" content="Chau">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sydnie Chau · Software Engineer">
+  <meta name="twitter:description" content="Software engineer at Radix Trading in New York. Previously Databricks, LinkedIn, and Stripe.">
+  <meta name="twitter:image" content="https://sydnie.me/og.png">
+  <meta name="twitter:image:alt" content="Sydnie Chau, software engineer at Radix Trading in New York, with a pixel art character">
+
+  <!-- structured data for search engines and scrapers -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://sydnie.me/",
+    "dateModified": "2026-11-30",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Sydnie Chau",
+      "url": "https://sydnie.me/",
+      "image": "https://sydnie.me/og.png",
+      "jobTitle": "Software Engineer",
+      "worksFor": { "@type": "Organization", "name": "Radix Trading", "url": "https://www.radixtrading.com" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Waterloo", "url": "https://uwaterloo.ca" },
+      "address": { "@type": "PostalAddress", "addressLocality": "New York", "addressRegion": "NY", "addressCountry": "US" },
+      "knowsAbout": ["Software engineering", "Distributed systems", "Infrastructure", "Trading systems"],
+      "sameAs": ["https://www.linkedin.com/in/sydniechau/", "https://github.com/sydnie-chau"]
+    }
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">

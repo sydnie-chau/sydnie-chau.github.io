@@ -1,0 +1,10 @@
+# Sydnie Chau
+
+> Software engineer (quantitative technologist) at Radix Trading in New York.
+
+- Previously: search infrastructure at Databricks, mobile at LinkedIn, payments at Stripe
+- Education: computer science, University of Waterloo
+- Interests: building scalable systems and the infrastructure underneath them
+- Site: https://sydnie.me/
+- LinkedIn: https://www.linkedin.com/in/sydniechau/
+- GitHub: https://github.com/sydnie-chau
