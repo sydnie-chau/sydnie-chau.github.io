@@ -8,8 +8,8 @@
   <meta name="author" content="Sydnie Chau">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://sydnie.me/">
-  <meta name="theme-color" content="#faf5f0" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#15110f" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#faf5f0">
+  <meta name="color-scheme" content="light">
 
   <!-- icons -->
   <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
@@ -147,7 +147,7 @@
     body { --edge: clamp(16px, 8vw, 112px); padding-left: var(--edge); }
     @media (max-width: 600px) { body { padding-left: 16px; } .stage { margin-left: auto; margin-right: auto; } }
     :root { --accent: #b4532a; --bar: #f7efe8; --bg: #faf5f0; --btn: #efe4da; --btn-line: #d9cabd; --dots: #ece2d8; --ink: #2b2523; --line: #e3d6cb; --link-line: rgba(180, 83, 42, .35); --muted: #85776f; --rule: #efe5dc; --shadow: rgba(80, 50, 30, .07); --window: #fffdfb; }
-    @media (prefers-color-scheme: dark) { :root { --accent: #e8987a; --bar: #231d1a; --bg: #15110f; --btn: #332a26; --btn-line: #4a3d37; --dots: #231d1a; --ink: #efe6e1; --line: #3a302b; --link-line: rgba(232, 152, 122, .4); --muted: #a39189; --rule: #2e2622; --shadow: rgba(0, 0, 0, .35); --window: #1c1715; } }
+    :root { color-scheme: light; }
     body { background: var(--bg) radial-gradient(var(--dots) 1px, transparent 1px) 0 0 / 22px 22px; padding-bottom: 48px; }
     .me { display: none; }
     .stage { margin-top: 72px; }
