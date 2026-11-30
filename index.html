@@ -156,7 +156,26 @@
     .bar { border-bottom: 1px solid var(--line); padding: 10px 14px; }
     .bar button { border: 1px solid var(--btn-line); background: var(--btn); }
     .body { padding: 28px 40px 30px; }
-    a { border-bottom: 1px solid var(--link-line); }
+    /* 1. the window fades in and rises slightly on load */
+    @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    .window { animation: rise .6s cubic-bezier(.2, .7, .2, 1) backwards; transition: transform .25s ease, box-shadow .25s ease; }
+    /* 5. the window lifts a little and its shadow deepens on hover */
+    .window:hover { transform: translateY(-2px); box-shadow: 0 16px 40px var(--shadow), 0 3px 8px var(--shadow); }
+    /* 2. then the name, each paragraph, and the contact line follow one after another */
+    .body > * { animation: rise .5s cubic-bezier(.2, .7, .2, 1) both; }
+    .body > :nth-child(1) { animation-delay: .15s; }
+    .body > :nth-child(2) { animation-delay: .23s; }
+    .body > :nth-child(3) { animation-delay: .31s; }
+    .body > :nth-child(4) { animation-delay: .39s; }
+    .contact { animation: rise .5s .5s cubic-bezier(.2, .7, .2, 1) both; }
+    /* 4. link underlines draw in from the left on hover */
+    a {
+      border-bottom: 0; padding-bottom: 1px;
+      background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat,
+                  linear-gradient(var(--link-line), var(--link-line)) 0 100% / 100% 1px no-repeat;
+      transition: background-size .3s ease;
+    }
+    a:hover { background-size: 100% 1px, 100% 1px; }
     .interests { border-top: 1px solid var(--rule); }
     /* contact sits right under the window, lined up with its left edge */
     .contact { position: static; margin-top: 18px; font-size: 14px; }
