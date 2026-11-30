@@ -180,6 +180,12 @@
     /* contact sits right under the window, lined up with its left edge */
     .contact { position: static; margin-top: 18px; font-size: 14px; }
     @media (max-width: 480px) { .body { padding: 22px 24px 24px; } }
+    .bar button { transition: background-color .25s ease, border-color .25s ease; }
+    .bar:hover button:nth-child(1) { background: #f4a99c; border-color: #df8e80; }
+    .bar:hover button:nth-child(2) { background: #f6d197; border-color: #e0b574; }
+    .bar:hover button:nth-child(3) { background: #bcd6a6; border-color: #a0bd8a; }
+    html { background: var(--bg); overscroll-behavior: none; }
+    body { min-height: 100svh; overscroll-behavior: none; }
   </style>
 </head>
 <body>
